@@ -1,7 +1,7 @@
 
 // Supabase project credentials
-const SUPABASE_URL = 'PASTE_YOUR_PROJECT_URL_HERE';
-const SUPABASE_PUBLISHABLE_KEY = 'PASTE_YOUR_PUBLISHABLE_KEY_HERE';
+const SUPABASE_URL = 'https://vyiarjqsorztodvngnhi.supabase.co';
+const SUPABASE_PUBLISHABLE_KEY = 'sb_publishable_x7Y7bJ0hKpU3mSB__-S-9g_SR1D0By2';
 
 // Create Supabase connection
 const supabaseClient = window.supabase.createClient(
