@@ -1681,3 +1681,20 @@ renderHistory();
 renderProfile();
 
 setInterval(updateNameCooldown, 15000);
+
+async function testSupabaseConnection() {
+    const { data, error } = await supabaseClient
+        .from('connection_test')
+        .select('*');
+
+    if (error) {
+        console.error('Supabase connection failed:', error);
+        return;
+    }
+
+    console.log('Supabase connection successful!');
+    console.log('Database response:', data);
+}
+
+document.addEventListener('DOMContentLoaded', testSupabaseConnection);
+
