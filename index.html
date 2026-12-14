@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="lt">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BoomFood · Maisto pristatymas</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/catalog.css">
+  <link rel="stylesheet" href="css/tracking.css">
+</head>
+<body>
+  <header>
+    <div class="wrap bar">
+      <button id="home" class="brand"><img src="images/boomfood-cyber.png" alt="BoomFood"></button>
+      <button id="location" class="place"></button>
+      <label class="search">
+        <span data-icon="search"></span>
+        <input id="query" type="search" maxlength="80" autocomplete="off" placeholder="Ieškoti patiekalo ar restorano">
+      </label>
+      <div class="actions">
+        <button id="likes" class="circle" data-icon="heart"></button>
+        <button id="history" class="circle" data-icon="receipt"></button>
+        <button id="account" class="circle" data-icon="user"></button>
+        <button id="basket" class="primary">
+          <span data-icon="bag"></span><span id="cartLabel">Krepšelis</span><b id="count">0</b>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <button id="syncNotice" hidden></button>
+    <button id="tracking" hidden></button>
+    <section id="hero"></section>
+    <nav id="categories"></nav>
+    <section id="restaurant" hidden></section>
+    <div class="tools">
+      <h2 id="heading">Patiekalai</h2>
+      <button id="random" class="surprise"></button>
+      <select id="sort"></select>
+      <div id="dishControls" hidden>
+        <button id="prevDishes" class="circle" aria-controls="results" data-icon="next"></button>
+        <button id="nextDishes" class="circle" aria-controls="results" data-icon="next"></button>
+      </div>
+    </div>
+    <div id="results" class="grid" role="region" aria-labelledby="heading"></div>
+    <button class="soft" id="more" hidden></button>
+    <section id="other">
+      <div class="tools"><h2 id="otherHeading">Restoranai</h2></div>
+      <div id="places" class="grid places"></div>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    <span id="notice"></span>
+    <button id="about">Apie mus</button>
+    <button id="theme"></button>
+    <button id="language"></button>
+  </footer>
+
+  <dialog id="dialog" aria-labelledby="title">
+    <button id="close" class="circle" data-icon="close"></button>
+    <div id="content"></div>
+  </dialog>
+  <div id="toast" role="status" hidden></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/catalog.js"></script>
+  <script src="js/vilnius.js"></script>
+  <script src="js/delivery.js"></script>
+  <script src="js/map.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/orders.js"></script>
+  <script src="js/pdf/jspdf.umd.min.js"></script>
+  <script src="js/pdf/assets.js"></script>
+  <script src="js/receipt.js"></script>
+  <script src="js/cloud.js"></script>
+  <script src="js/account.js"></script>
+  <script src="js/about.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
